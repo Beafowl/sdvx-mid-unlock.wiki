@@ -9,8 +9,9 @@ The plan is to take a community chart and turn it into KFC's format. That is wha
 ### Setting it up
 
 1. Set up ifs_layeredfs first, see [[Adding songs to the game]].
-2. Download VoxCharger from its [releases page](https://github.com/Beafowl/VoxCharger/releases) and unzip it anywhere. It needs the .NET Framework 4.7.2, which Windows 10 and 11 already have.
+2. Download VoxCharger from its [releases page](https://github.com/Beafowl/VoxCharger/releases) and unzip it anywhere.
 3. Start `VoxCharger.exe` and click **Choose game folder…**. Pick the game's `contents` folder, the one that holds `data` and `spice64.exe`.
+   Alternatively, you can just put `VoxCharger.exe` next to `spice64.exe`, it will automatically use that folder.
 4. Click **Mix**, then **Create…**, and give your mix a name, for example `custom`. VoxCharger creates `data_mods\custom` with everything it needs.
 
 The next time you start VoxCharger, pick your mix above the song list.
