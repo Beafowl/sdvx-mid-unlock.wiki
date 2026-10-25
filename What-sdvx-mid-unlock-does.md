@@ -14,10 +14,16 @@ This patch gives custom songs a folder of their own, named **Custom Songs**, wit
 
 The game needs to know which songs are custom. It uses a tag with the number 100 for that. In VoxCharger click **Tools**, then **Set mix tag…**, enter 100 and click **Save**. Every song of the mix gets the tag, and only tagged songs are moved. The game's own songs have no tag and stay where they are.
 
+## High-score download: 8192 IDs per request
+
+When the game starts, and again every 30 minutes, it downloads the high scores of all songs from the server. It asks for them 768 songs at a time, up to the highest music ID you have. With a few thousand custom songs that is dozens of requests, and if you card in while they are still running the game answers "server busy".
+
+This patch makes the game ask for 8192 IDs per request instead, so the download is over after a few requests. Tick it together with the other two.
+
 ## Installing the patches
 
 1. Open `spicecfg.exe`, go to the **Patches** tab and click **Import from URL**. Enter `https://beafowl.github.io/sdvx-mid-unlock` and click **Import**.
-2. Tick **Song ID limit: 65535**. If you use the tag, also tick **Custom Songs folder**.
+2. Tick **Song ID limit: 65535** and **High-score download: 8192 IDs per request**. If you use the tag, also tick **Custom Songs folder**.
 
 For convenience, patches from [sp2xpatcher](https://github.com/eamuse/sp2xpatcher) are also included.
 
