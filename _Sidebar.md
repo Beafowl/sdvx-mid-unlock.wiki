@@ -6,6 +6,7 @@
 - [[Getting charts]]
 - [[The song limit]]
 - [[What sdvx mid unlock does]]
+- [[Troubleshooting]]
 
 **Links**
 

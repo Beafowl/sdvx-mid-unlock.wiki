@@ -7,6 +7,7 @@ This wiki explains how custom songs get into KFC, why the game has a song limit,
 3. [[Getting charts]]: where custom charts come from, and how VoxCharger converts them
 4. [[The song limit]]: why the game crashes once there are too many songs
 5. [[What sdvx mid unlock does]]: the patches that remove the limit and tidy up the song list
+6. [[Troubleshooting]]: what to do when something does not work
 
 Tools mentioned in this wiki:
 
