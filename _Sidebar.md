@@ -6,7 +6,10 @@
 - [[Getting charts]]
 - [[The song limit]]
 - [[What sdvx mid unlock does]]
-- [[Troubleshooting]]
+
+**Troubleshooting**
+
+- [New songs missing](https://github.com/Beafowl/sdvx-mid-unlock/wiki/Troubleshooting#new-songs-missing)
 
 **Links**
 
